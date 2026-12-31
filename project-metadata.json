@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "name": "unlimitedbd-media-aspect-fit-planner",
   "title": "Media Aspect Fit Planner",
-  "summary": "Compute dimensions for fitting media without cropping",
+  "summary": "Work out the size and position to fit a video or picture into another frame, with bars or with cropping.",
   "collection": "UnlimitedBD Labs",
   "attribution": "Created and owned by Shoukhin.",
   "license": "MIT",
@@ -12,9 +12,9 @@
   "interface": {
     "kind": "cli",
     "example": "python tool.py example.json",
-    "inputs": "Bounded JSON; synthetic example and contract cases included",
-    "outputs": "Deterministic JSON decision evidence; no external side effects",
-    "limitations": "Offline reference implementation; evaluates supplied observations only, does not certify live systems."
+    "inputs": "One JSON file, described in README.md",
+    "outputs": "JSON on standard output; nothing else is changed",
+    "limitations": "It expects square pixels. The shape can change by less than one step of `multiple_of`. It only calculates: it does not open or change any video."
   },
   "source_files": [
     "core.py",
@@ -46,6 +46,6 @@
     "readme": "README.md",
     "llms": "llms.txt"
   },
-  "discovery_text": "Compute dimensions for fitting media without cropping",
+  "discovery_text": "Work out the size and position to fit a video or picture into another frame, with bars or with cropping.",
   "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
 }
